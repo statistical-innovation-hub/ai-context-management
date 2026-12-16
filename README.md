@@ -21,4 +21,9 @@ Initial skeleton. Specifications and conventions remain under development.
 
 ## License
 
-Pending selection.
+This repository applies different licenses to different components.
+
+- [CC BY 4.0](LICENSES/CC-BY-4.0.md) covers the original conceptual framework, specifications, documentation, manuscripts, diagrams, illustrations and AI-Context Modules.
+- [MIT](LICENSES/MIT.md) covers the original software implementation, tests, build scripts and automation scripts.
+
+See the [licensing policy](LICENSE.md) for component defaults, exceptions and guidance on examples, third-party materials and locally provisioned context.

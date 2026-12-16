@@ -11,3 +11,8 @@
   conceptual and documentation materials and MIT for software
   implementations, tests and automation scripts.
 - Complete CC BY 4.0 and MIT license texts.
+
+### Changed
+
+- Updated `README.md` to summarize the component-specific licensing policy
+  and link to the policy and both license texts.
