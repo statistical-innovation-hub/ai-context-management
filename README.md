@@ -64,6 +64,7 @@ A software implementation supporting the discovery, provisioning, dependency res
 | `src/` | Software implementation. |
 | `examples/` | Examples and reference implementations. |
 | `tests/` | Software tests and supporting validation resources. |
+| `ai-context/` | Repository-specific AI context and locally provisioned global context. |
 | `LICENSES/` | Complete texts of the applicable licenses. |
 
 The repository structure will evolve as the requirements of the initiative become more clearly established.
@@ -75,6 +76,18 @@ The initiative applies its own emerging principles to its development process.
 AI entities participating in the development and maintenance of this repository operate within working environments containing explicitly selected and provisioned AI context.
 
 Locally provisioned AI-Context Packages are maintained independently of the version-controlled contents of this repository. Their authoritative sources, versions and provisioning provenance are recorded separately.
+
+The current working environment combines Personal-Global Context
+with Organization-Repository Context. The latter is maintained in
+[ai-context/organization-repository/](ai-context/organization-repository/).
+
+Before undertaking AI-assisted development, provision the applicable
+Personal-Global Context from a published release of its authoritative
+source into `ai-context/personal-global/`. Preserve its licensing
+information and record its provisioning provenance locally.
+
+The personal context selected for each working environment must
+correspond to its intended context owner.
 
 Repository-specific instructions for AI entities are established in [AGENTS.md](AGENTS.md).
 
